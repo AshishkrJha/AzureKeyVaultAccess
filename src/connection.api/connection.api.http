@@ -1,0 +1,23 @@
+@connection.api_HostAddress = http://localhost:5252
+
+//GET {{connection.api_HostAddress}}/weatherforecast/
+//Accept: application/json
+
+###
+//@host = https://localhost:7001
+
+### Set
+PUT {{host}}/dev/secrets/mySecret
+Content-Type: application/json
+
+{ "value": "hello-from-api" }
+
+### Get
+GET {{host}}/dev/secrets/mySecret
+Accept: application/json
+
+### Delete
+DELETE {{host}}/dev/secrets/mySecret
+
+### Purge (permanent)
+DELETE {{host}}/dev/secrets/mySecret/purge

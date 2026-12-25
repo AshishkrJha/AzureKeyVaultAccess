@@ -1,0 +1,8 @@
+#ignore unnecessary files
+bin/
+obj/
+*.bat
+*.docx
+.vs/
+/bin/
+/obj/

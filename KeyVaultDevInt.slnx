@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/connection.api/connection.api.csproj" />
+    <Project Path="src/SecureService.common/SecureService.common.csproj" />
+  </Folder>
+</Solution>
